@@ -22,7 +22,8 @@ var DEFAULTS=[
 {name:"Gajuwaka Godown 2 — Block B 42-42",title:"Gajuwaka, Andhra Pradesh, India",address:"Block B, 42-42, Auto Nagar, Gajuwaka, Andhra Pradesh 530012, India",latitude:17.6959995,longitude:83.2032714},
 {name:"Gajuwaka Godown 3 — M6V2+VR3",title:"Gajuwaka, Andhra Pradesh, India",address:"M6V2+VR3, Auto Nagar, Gajuwaka, Andhra Pradesh 530012, India",latitude:17.6947676,longitude:83.2021152},
 {name:"Gajuwaka Godown 4 — Chettivanipalem",title:"Gajuwaka, Andhra Pradesh, India",address:"7-8-4415, Opp. Substation, Chettivanipalem, Gajuwaka, Andhra Pradesh 530012, India",latitude:17.6924118,longitude:83.2052928},
-{name:"Gajuwaka Godown 5 — Canara Bank Road",title:"Gajuwaka, Andhra Pradesh, India",address:"M6W3+557, 48, Autonagar Canara Bank Road, Block B, Auto Nagar, Gajuwaka, Andhra Pradesh 530012, India",latitude:17.6953472,longitude:83.2026007}
+{name:"Gajuwaka Godown 5 — Canara Bank Road",title:"Gajuwaka, Andhra Pradesh, India",address:"M6W3+557, 48, Autonagar Canara Bank Road, Block B, Auto Nagar, Gajuwaka, Andhra Pradesh 530012, India",latitude:17.6953472,longitude:83.2026007},
+  {name:" SARAIPALLI  — Plot 53",title:" Mahasamund, Chhattisgarh, India ",address:" GWR9+XCP, Nayaband, Hardi, Saraipali, Mahasamund,Chhattisgarh - 493559, India ",latitude: 21.542463,longitude: 82.918578}
 ];
 var $=function(id){return document.getElementById(id);},presets=loadPresets(),rows=[],tileCache={};
 function loadPresets(){try{var p=JSON.parse(localStorage.getItem("geotag-presets")||"null");return Array.isArray(p)&&p.length?p:DEFAULTS.map(function(x){return Object.assign({},x);});}catch(e){return DEFAULTS.map(function(x){return Object.assign({},x);});}}
